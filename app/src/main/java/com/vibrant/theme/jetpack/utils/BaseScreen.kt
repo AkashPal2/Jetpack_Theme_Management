@@ -1,4 +1,4 @@
-package com.vibrant.theme.jetpack
+package com.vibrant.theme.jetpack.utils
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -13,7 +13,7 @@ import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.vibrant.theme.jetpack.Utils.StatusBarSetup
+import com.vibrant.theme.jetpack.utils.Utils.StatusBarSetup
 
 @Composable
 fun BaseScreen(

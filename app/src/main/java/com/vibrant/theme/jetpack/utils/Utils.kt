@@ -1,4 +1,5 @@
-package com.vibrant.theme.jetpack
+package com.vibrant.theme.jetpack.utils
+
 import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -21,9 +22,9 @@ object Utils {
     ) {
         StatusBarIconsColor(darkIcons)
         Box(
-            modifier = Modifier
+            modifier = Modifier.Companion
                 .fillMaxWidth()
-                .windowInsetsTopHeight(WindowInsets.statusBars)
+                .windowInsetsTopHeight(WindowInsets.Companion.statusBars)
                 .background(color)
         )
     }
